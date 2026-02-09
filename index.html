@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechTrain - Entraînement Entretiens Python</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon">TT</div>
+            </div>
+            <h1>TechTrain Interview</h1>
+            <p class="subtitle">Entraînez-vous aux entretiens techniques Python</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-label">Question</div>
+                <div class="stat-value"><span id="current-question">1</span>/<span id="total-questions">10</span></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Score</div>
+                <div class="stat-value" id="score">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Taux de réussite</div>
+                <div class="stat-value"><span id="success-rate">0</span>%</div>
+            </div>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+            <!-- Quiz content will be inserted here -->
+        </div>
+    </div>
+</body>
+</html>
